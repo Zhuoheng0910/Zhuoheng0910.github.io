@@ -1,6 +1,8 @@
-@article{wang2025dribble,
-  title={Dribble Master: Learning Agile Humanoid Dribbling Through Legged Locomotion},
+@inproceedings{wang2026dribble,
+  title={Dribble master: Learning agile humanoid dribbling through legged locomotion},
   author={Wang, Zhuoheng and Zhou, Jinyin and Wu, Qi},
-  journal={arXiv preprint arXiv:2505.12679},
-  year={2025}
+  booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)},
+  pages={5845--5852},
+  year={2026},
+  organization={IEEE}
 }

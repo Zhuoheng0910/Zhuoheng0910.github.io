@@ -1,9 +1,8 @@
-@misc{Jang2025,
-    title = {SEEC: Stable End-Effector Control with Model-Enhanced  Residual Learning for Humanoid Loco-Manipulation},
-    author = {Jaehwi Jang and Zhuoheng Wang and Ziyi Zhou and Feiyang Wu and Ye Zhao},
-    year  = {2025},
-    date = {2025-09-16},
-    pubstate = {submitted},
-    tppubtype = {misc}
+@inproceedings{jang2026seec,
+  title={SEEC: Stable end-effector control with model-enhanced residual learning for humanoid loco-manipulation},
+  author={Jang, Jaehwi and Wang, Zhuoheng and Zhou, Ziyi and Wu, Feiyang and Zhao, Ye},
+  booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)},
+  pages={1989--1996},
+  year={2026},
+  organization={IEEE}
 }
-

@@ -68,6 +68,7 @@ exclude:
   - CNAME
   - command.txt
   - todo.txt
+  - vendor
 include:
   - _pages
 
